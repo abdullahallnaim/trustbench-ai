@@ -406,3 +406,8 @@ Numbered academic references and primary documentation used in the narrative rev
 ## 13. License, citation and contributor transparency
 
 The project code is provided under the MIT license. Cite the original publications and datasets as appropriate and respect their separate terms. `CITATION.cff` is included with provisional contributor metadata; the repository owner should review the ownership, attribution and author list before publishing. This initial artifact was developed with AI assistance. Anyone presenting it as portfolio work should independently reproduce the experiments, understand the code and methodology, make and document personal contributions, and disclose assistance where required by the academic institution. It is not a peer-reviewed article and should not be listed as a publication. A transparent repository with personal experiment notes, commits and validated extensions is the appropriate portfolio representation.
+
+
+## V2 exploratory research track
+
+V2 investigates label-delayed regression error estimation (FARE). The candidate does not yet outperform the strongest tested baseline. See [research protocol and pilot results](research/v2/README.md) and [standalone dashboard](site/v2.html). V1 remains the original benchmark.

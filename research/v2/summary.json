@@ -1,0 +1,375 @@
+{
+  "status": "Exploratory pilot; not confirmatory. Metrics rounded to 8 decimal places from actual local run.",
+  "reference": "100 * (target RMSE / clean source calibration RMSE - 1)",
+  "seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "n": 450,
+  "methods": [
+    "no_change",
+    "mean_js",
+    "weighted_js",
+    "output_shift",
+    "direct_loss",
+    "fare_no_dependence",
+    "fare"
+  ],
+  "groups": {
+    "all": [
+      {
+        "method": "no_change",
+        "mae": 11.52377693,
+        "bias": -6.42544547,
+        "n": 450
+      },
+      {
+        "method": "mean_js",
+        "mae": 12.34561031,
+        "bias": 2.7717989,
+        "n": 450
+      },
+      {
+        "method": "weighted_js",
+        "mae": 11.06422588,
+        "bias": 1.39687337,
+        "n": 450
+      },
+      {
+        "method": "output_shift",
+        "mae": 10.75053567,
+        "bias": 2.26077747,
+        "n": 450
+      },
+      {
+        "method": "direct_loss",
+        "mae": 11.55232049,
+        "bias": -5.89251425,
+        "n": 450
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 11.88613495,
+        "bias": 1.8224914,
+        "n": 450
+      },
+      {
+        "method": "fare",
+        "mae": 11.57096538,
+        "bias": 0.39242749,
+        "n": 450
+      }
+    ],
+    "diabetes": [
+      {
+        "method": "no_change",
+        "mae": 15.17704086,
+        "bias": -12.46885025,
+        "n": 225
+      },
+      {
+        "method": "mean_js",
+        "mae": 15.48784837,
+        "bias": 2.14270607,
+        "n": 225
+      },
+      {
+        "method": "weighted_js",
+        "mae": 12.87624131,
+        "bias": -0.80888048,
+        "n": 225
+      },
+      {
+        "method": "output_shift",
+        "mae": 12.99232731,
+        "bias": 0.79033754,
+        "n": 225
+      },
+      {
+        "method": "direct_loss",
+        "mae": 14.62277369,
+        "bias": -11.94722472,
+        "n": 225
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 14.92260075,
+        "bias": 0.68357773,
+        "n": 225
+      },
+      {
+        "method": "fare",
+        "mae": 14.40890288,
+        "bias": -2.91908809,
+        "n": 225
+      }
+    ],
+    "star98": [
+      {
+        "method": "no_change",
+        "mae": 7.870513,
+        "bias": -0.38204068,
+        "n": 225
+      },
+      {
+        "method": "mean_js",
+        "mae": 9.20337226,
+        "bias": 3.40089173,
+        "n": 225
+      },
+      {
+        "method": "weighted_js",
+        "mae": 9.25221044,
+        "bias": 3.60262722,
+        "n": 225
+      },
+      {
+        "method": "output_shift",
+        "mae": 8.50874403,
+        "bias": 3.7312174,
+        "n": 225
+      },
+      {
+        "method": "direct_loss",
+        "mae": 8.48186729,
+        "bias": 0.16219622,
+        "n": 225
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 8.84966914,
+        "bias": 2.96140506,
+        "n": 225
+      },
+      {
+        "method": "fare",
+        "mae": 8.73302788,
+        "bias": 3.70394307,
+        "n": 225
+      }
+    ],
+    "missing": [
+      {
+        "method": "no_change",
+        "mae": 8.62429116,
+        "bias": -2.34258956,
+        "n": 90
+      },
+      {
+        "method": "mean_js",
+        "mae": 18.60133681,
+        "bias": 18.43001292,
+        "n": 90
+      },
+      {
+        "method": "weighted_js",
+        "mae": 12.46944235,
+        "bias": 11.83597454,
+        "n": 90
+      },
+      {
+        "method": "output_shift",
+        "mae": 7.77256991,
+        "bias": 3.77105143,
+        "n": 90
+      },
+      {
+        "method": "direct_loss",
+        "mae": 8.55854423,
+        "bias": -2.15153192,
+        "n": 90
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 12.35569642,
+        "bias": 4.22936713,
+        "n": 90
+      },
+      {
+        "method": "fare",
+        "mae": 13.93524836,
+        "bias": -2.42954878,
+        "n": 90
+      }
+    ],
+    "noise": [
+      {
+        "method": "no_change",
+        "mae": 11.50875413,
+        "bias": -6.45792298,
+        "n": 90
+      },
+      {
+        "method": "mean_js",
+        "mae": 9.44139217,
+        "bias": 0.86057822,
+        "n": 90
+      },
+      {
+        "method": "weighted_js",
+        "mae": 9.74698839,
+        "bias": 0.2640029,
+        "n": 90
+      },
+      {
+        "method": "output_shift",
+        "mae": 9.56743244,
+        "bias": -1.52363781,
+        "n": 90
+      },
+      {
+        "method": "direct_loss",
+        "mae": 11.15667569,
+        "bias": -7.19773963,
+        "n": 90
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 9.41929876,
+        "bias": -0.99558134,
+        "n": 90
+      },
+      {
+        "method": "fare",
+        "mae": 9.35671531,
+        "bias": 0.46235006,
+        "n": 90
+      }
+    ],
+    "outlier": [
+      {
+        "method": "no_change",
+        "mae": 15.74672833,
+        "bias": -12.06129326,
+        "n": 90
+      },
+      {
+        "method": "mean_js",
+        "mae": 14.06615684,
+        "bias": -7.51515188,
+        "n": 90
+      },
+      {
+        "method": "weighted_js",
+        "mae": 13.81266754,
+        "bias": -7.50608781,
+        "n": 90
+      },
+      {
+        "method": "output_shift",
+        "mae": 12.47557653,
+        "bias": -5.50320521,
+        "n": 90
+      },
+      {
+        "method": "direct_loss",
+        "mae": 15.93833147,
+        "bias": -12.01702618,
+        "n": 90
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 12.83066682,
+        "bias": -7.12816168,
+        "n": 90
+      },
+      {
+        "method": "fare",
+        "mae": 11.98112707,
+        "bias": -6.77981583,
+        "n": 90
+      }
+    ],
+    "shift": [
+      {
+        "method": "no_change",
+        "mae": 11.49955267,
+        "bias": -6.44019644,
+        "n": 90
+      },
+      {
+        "method": "mean_js",
+        "mae": 10.01449448,
+        "bias": 0.57451575,
+        "n": 90
+      },
+      {
+        "method": "weighted_js",
+        "mae": 9.86699173,
+        "bias": 1.05267156,
+        "n": 90
+      },
+      {
+        "method": "output_shift",
+        "mae": 15.76916203,
+        "bias": 13.9228865,
+        "n": 90
+      },
+      {
+        "method": "direct_loss",
+        "mae": 11.95027652,
+        "bias": -3.18337578,
+        "n": 90
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 16.5740001,
+        "bias": 14.02321019,
+        "n": 90
+      },
+      {
+        "method": "fare",
+        "mae": 14.01022663,
+        "bias": 9.57340278,
+        "n": 90
+      }
+    ],
+    "shuffle": [
+      {
+        "method": "no_change",
+        "mae": 10.23955836,
+        "bias": -4.82522511,
+        "n": 90
+      },
+      {
+        "method": "mean_js",
+        "mae": 9.60467128,
+        "bias": 1.5090395,
+        "n": 90
+      },
+      {
+        "method": "weighted_js",
+        "mae": 9.42503936,
+        "bias": 1.33780565,
+        "n": 90
+      },
+      {
+        "method": "output_shift",
+        "mae": 8.16793746,
+        "bias": 0.63679243,
+        "n": 90
+      },
+      {
+        "method": "direct_loss",
+        "mae": 10.15777456,
+        "bias": -4.91289775,
+        "n": 90
+      },
+      {
+        "method": "fare_no_dependence",
+        "mae": 8.25101263,
+        "bias": -1.01637732,
+        "n": 90
+      },
+      {
+        "method": "fare",
+        "mae": 8.57150955,
+        "bias": 1.13574923,
+        "n": 90
+      }
+    ]
+  }
+}
