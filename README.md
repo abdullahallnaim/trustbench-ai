@@ -406,3 +406,26 @@ Numbered academic references and primary documentation used in the narrative rev
 ## 13. License, citation and contributor transparency
 
 The project code is provided under the MIT license. Cite the original publications and datasets as appropriate and respect their separate terms. `CITATION.cff` is included with provisional contributor metadata; the repository owner should review the ownership, attribution and author list before publishing. This initial artifact was developed with AI assistance. Anyone presenting it as portfolio work should independently reproduce the experiments, understand the code and methodology, make and document personal contributions, and disclose assistance where required by the academic institution. It is not a peer-reviewed article and should not be listed as a publication. A transparent repository with personal experiment notes, commits and validated extensions is the appropriate portfolio representation.
+
+
+## V2 exploratory research track
+
+V2 investigates label-delayed regression error estimation (FARE). The candidate does not yet outperform the strongest tested baseline. See [research protocol and pilot results](research/v2/README.md) and [standalone dashboard](site/v2.html). V1 remains the original benchmark.
+
+
+## V2 extension: FARE-Audit
+
+See the [FARE-Audit research report](research/v2/AUDIT_RESULTS.md), [frozen exploratory protocol](research/v2/AUDIT_PROTOCOL.md), and [interactive results explorer](site/audit.html). The eight-dataset, 576-batch extension studies corruption-augmented loss estimation and limited-label audit designs. It changes the target statistic to normalized MSE. Results are exploratory, including negative results against loss-stratified sampling; no novelty or publication-readiness claim is made.
+
+
+## V2 independent-dataset validation (2026-12-06)
+
+The frozen FARE-Audit score was evaluated on **ten new datasets** (13,712 eligible records; seven chronological holdouts and one group-disjoint split), 240 model-batch outcomes, three matched nominal label budgets, and 96 sampling repeats per batch/budget. The study executes the upstream LURE estimator method with a local fixed acquisition proposal and verifies the upstream fixed-lambda PPI mean point estimate against uniform residual correction. StratPPI and PPAT are explicitly simplified adaptations, not full author implementations. At 20% budget the candidate did not establish superiority: paired FARE/loss-strata geometric RMSE ratio 1.014 (exploratory 95% dataset-block bootstrap interval 0.981–1.063; sign-test p=0.344). Nominal 95% approximate interval coverage was only 85.22%. Negative results are retained; no publication-ready novelty claim is made.
+
+- [Prospective validation protocol](research/v2/VALIDATION_PROTOCOL.md)
+- [Independent-task validation report and references](research/v2/VALIDATION_RESULTS.md)
+- [Interactive validation explorer](site/validation.html)
+- [Exact measured summary](research/v2/validation_summary.json) and [compressed raw batch records](research/v2/validation_raw.json.gz)
+- [Validation runner](trustbench/validate_audit.py), [tests](tests/test_validate_audit.py), [LURE attribution](research/v2/THIRD_PARTY_LURE.md), [PPI attribution](research/v2/THIRD_PARTY_PPI.md)
+
+Run `python -m pytest -q`, `python -m trustbench.validate_audit`, and `python -m trustbench.build_validation_site` with the pinned research environment. Local checks: 28 tests passed; 66 dashboard filter combinations and mobile width verified. GitHub-hosted CI and public deployment are not verified for this branch.
