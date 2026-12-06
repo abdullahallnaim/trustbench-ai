@@ -411,3 +411,8 @@ The project code is provided under the MIT license. Cite the original publicatio
 ## V2 exploratory research track
 
 V2 investigates label-delayed regression error estimation (FARE). The candidate does not yet outperform the strongest tested baseline. See [research protocol and pilot results](research/v2/README.md) and [standalone dashboard](site/v2.html). V1 remains the original benchmark.
+
+
+## V2 extension: FARE-Audit
+
+See the [FARE-Audit research report](research/v2/AUDIT_RESULTS.md), [frozen exploratory protocol](research/v2/AUDIT_PROTOCOL.md), and [interactive results explorer](site/audit.html). The eight-dataset, 576-batch extension studies corruption-augmented loss estimation and limited-label audit designs. It changes the target statistic to normalized MSE. Results are exploratory, including negative results against loss-stratified sampling; no novelty or publication-readiness claim is made.
